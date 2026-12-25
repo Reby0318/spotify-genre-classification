@@ -1,6 +1,6 @@
 # Spotify Genre Classification & Audio Feature Analysis
 
-Multi-class genre classification of 114,000 Spotify tracks across 114 genres using machine learning and statistical analysis of Spotify API audio features.
+Audio-feature analysis of 114,000 Spotify tracks across 114 genres, with a genre classifier trained on 20 of them, using machine learning and statistical analysis of Spotify API audio features.
 
 ## Key Highlights
 
@@ -64,10 +64,11 @@ To reproduce:
 
 ## Key Findings
 
-- **Audio features encode genre** — the classifier significantly outperforms the 5% random baseline across 20 genres
+- **Audio features carry some genre information** — the classifier picks the right genre 48.6% of the time across 20 genres (random guessing: 5%). The other 94 genres were not modelled
 - **Top-5 accuracy is strong** — practical for recommendation systems where suggesting similar genres is acceptable
 - **PCA reveals genre clusters** — classical and hip-hop occupy distinct regions, while pop/rock overlap
 - **Popularity is acoustic-independent** — streaming success depends on non-acoustic factors (artist fame, playlisting, marketing)
+- **Known limit:** duplicate tracks were not removed before splitting the data, so accuracy may be overstated
 - **All statistical tests significant** — ANOVA confirms real audio differences across genres
 
 ## Author
